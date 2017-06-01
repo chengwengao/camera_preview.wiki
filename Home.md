@@ -1,2 +1,2 @@
-部署和发布该项目需要了解一些Node.js相关知识，推荐学习菜鸟教程上的《npm使用介绍》一文（学习该文的前提是前面有关Node.js的安装、配置以及创建应用已经掌握），原文网址：http://www.runoob.com/nodejs/nodejs-npm.html
+部署和发布该项目需要了解一些Node.js相关知识，快读入门的话推荐学习菜鸟教程上的《npm使用介绍》一文（学习该文的前提是前面有关Node.js的安装、配置以及创建应用已经掌握），原文网址：http://www.runoob.com/nodejs/nodejs-npm.html
 ，安装好npm后，在项目根目录下执行npm intall & npm start，等待执行完成后在浏览器访问localhost:3000/list即可
